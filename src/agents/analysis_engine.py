@@ -176,6 +176,5 @@ Be specific, actionable, and prioritize the most material issues."""
         }
 
     except Exception as e:
-        # Re-raise major errors to be caught by the main application's error handling
         st.error(f"Overall analysis process failed: {str(e)}")
         raise
